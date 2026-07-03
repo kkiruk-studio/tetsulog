@@ -7,7 +7,7 @@ Output: ./index.html (ja, root/default), ./ko/index.html, ./en/index.html
 import pathlib
 
 ROOT = pathlib.Path(__file__).parent
-BASE_URL = "https://kkirukstudio.com/tetsulog/"
+BASE_URL = "https://www.kkirukstudio.com/tetsulog/"
 
 # Filled in after App Store approval (e.g. https://apps.apple.com/app/id1234567890).
 # While empty, the CTA renders as a disabled "coming soon" pill instead of a
